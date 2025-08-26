@@ -1,0 +1,24 @@
+#include <stdio.h>
+int su(char arr[],int m){
+	for(int i=0;i<m;i++){
+		//TODO
+		scanf("%c",&arr[i]);
+	}
+	for(int i=0;i<m/2;i++){
+		//TODO
+		int temp=arr[i];
+		arr[i]=arr[m-1-i];
+		arr[m-1-i]=temp;
+	}
+	printf("%s",arr);
+}
+
+
+int main()
+{
+	int m;
+	char arr[m];
+	scanf("%d",&m);
+	su(arr,m);
+	return 0;
+}
