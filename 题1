@@ -22,3 +22,26 @@ int main()
 	su(arr,m);
 	return 0;
 }
+//修改版本
+#include <stdio.h>
+#include <string.h>
+int su(char arr[]){
+	scanf("%s",arr);
+	int m=strlen(arr);
+	for(int i=0;i<m/2;i++){
+		//TODO
+		char temp=arr[i];
+		arr[i]=arr[m-1-i];
+		arr[m-1-i]=temp;
+	}
+	printf("%s",arr);
+}
+
+
+int main()
+{
+	char arr[100];
+	scanf("%s",arr);
+	su(arr);
+	return 0;
+}
